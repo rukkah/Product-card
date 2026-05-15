@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Github repository link](https://your-solution-url.com)
-- Live Site URL: [Netlify live site](https://your-live-site-url.com)
+- Solution URL: [Github repository link](https://github.com/rukkah/Product-card)
+- Live Site URL: [Netlify live site](https://product-card-challenge1.netlify.app/)
 
 ## My process
 

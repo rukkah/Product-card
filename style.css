@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(30, 38%, 92%);
+    min-height: 100vh;
+}
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.card{
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 8px;
+    max-width: 375px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    box-shadow: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-image img{
+    width: 100%;
+    display: block;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.category{
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-family: "Montserrat", sans-serif;
+    color: hsl(228, 12%, 48%);
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+h1{
+    font-family: "Fraunces", serif;
+    font-size: 1.85rem;
+    line-height: 1;
+}     
+
+.description{
+   font-family: "Montserrat", sans-serif;
+    color: hsl(228, 12%, 48%); 
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.current-prize{
+    font-family: "Fraunces", serif;
+    font-size: 1.9rem;
+    color: hsl(158, 36%, 37%);
+    font-weight: bold;
+}
+
+.old-prize{
+    text-decoration: line-through;
+    font-family: "Montserrat", sans-serif;
+    color: hsl(228, 12%, 48%); 
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+.prize {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.btn {
+    border: none;
+    background-color: hsl(158, 36%, 37%);
+    padding: 0.9rem;
+    border-radius: 8px;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover{
+    background-color: hsl(158, 42%, 18%);
+}
+
+.btn:focus{
+    outline: 2px solid hsl(158, 42%, 18%);
+    outline-offset: 3px;
+}
+
+/* desktop design */
+@media (min-width: 768px) {
+    .card{
+        display: flex;
+        max-width: 600px;
+    }
+    .card-image,
+    .card-content{
+        width: 50%;;
+    }
+    .card-image img {
+        height: 100%;
+        object-fit: cover;
+        width: 100%;
+        display: block;
+    }
+}
+
+.attribution{
+    font-family: "Fraunces", serif;
+    font-size: 0.85rem;
+}
+
+.me{
+    color: black;
+    font-weight: bold;
+}
